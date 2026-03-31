@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAVORH – Servis a údržba bazénů Liberec</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#hero">
+    <img src="bavorh-logo.png" alt="BAVORH logo" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="#sluzby">Služby</a></li>
+    <li><a href="#proc-my">Proč my</a></li>
+    <li><a href="#cenik">Ceník</a></li>
+    <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+  </ul>
+  <div class="nav-burger" id="burger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<div class="nav-mobile" id="mobileNav">
+  <a href="#sluzby" onclick="toggleMenu()">Služby</a>
+  <a href="#proc-my" onclick="toggleMenu()">Proč my</a>
+  <a href="#cenik" onclick="toggleMenu()">Ceník</a>
+  <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid">
+    <div class="hero-content reveal">
+      <div class="hero-badge">Liberec a okolí</div>
+      <h1 class="hero-title">
+        Váš bazén<br />
+        v <span>perfektní kondici</span><br />
+        celou sezónu
+      </h1>
+      <p class="hero-sub">
+        Profesionální servis a údržba bazénů – od jarního zprovoznění po zimní zazimování. Postaráme se o vše, vy si jen užívejte čistou vodu.
+      </p>
+      <div class="hero-btns">
+        <a href="#kontakt" class="btn-primary">Nezávazná poptávka</a>
+        <a href="#sluzby" class="btn-secondary">Naše služby</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-pool-card">
+        <div class="pool-image-placeholder">
+          <div class="pool-icon">🏊</div>
+          <svg class="pool-wave" viewBox="0 0 480 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 30 Q60 0 120 30 Q180 60 240 30 Q300 0 360 30 Q420 60 480 30 L480 60 L0 60 Z" fill="rgba(255,255,255,.15)"/>
+          </svg>
+        </div>
+        <div class="pool-card-body">
+          <h3>Kompletní péče o váš bazén</h3>
+          <p>Jarní zprovoznění · Zimní zazimování · Servis</p>
+        </div>
+      </div>
+      <div class="hero-stat-cards">
+        <div class="stat-card">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">let zkušeností</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">spokojených klientů</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div id="stats">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <span class="num">10+</span>
+      <span class="desc">let na trhu</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="num">200+</span>
+      <span class="desc">ošetřených bazénů</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="num">48h</span>
+      <span class="desc">reakční doba</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="num">12</span>
+      <span class="desc">měsíců v roce</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="sluzby">
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-label reveal">Co nabízíme</div>
+        <h2 class="section-title reveal">Kompletní servis<br />bazénů pod jednou střechou</h2>
+      </div>
+      <p class="section-sub reveal">Od jarního otevření až po zimní uzavření – postaráme se o váš bazén v každém ročním období.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🌱</div>
+        <h3>Jarní zprovoznění</h3>
+        <p>Kompletní příprava bazénu na sezónu – čištění, kontrola technologie, nastavení chemie vody a první spuštění filtrace.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔄</div>
+        <h3>Pravidelná údržba</h3>
+        <p>Týdenní nebo dvoutýdenní návštěvy – kontrola a úprava chemie, čištění stěn, vyklízení filtru, dohled nad technologií.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">❄️</div>
+        <h3>Zazimování bazénu</h3>
+        <p>Odborné připravení bazénu na zimní období, ochrana potrubí před mrazem, konzervace technologie.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">⚙️</div>
+        <h3>Servis technologie</h3>
+        <p>Opravy a servis čerpadel, filtrací, výměníků tepla a dalších bazénových systémů. Rychlá diagnostika a oprava.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🧪</div>
+        <h3>Kontrola kvality vody</h3>
+        <p>Profesionální rozbor a úprava chemie vody – pH, chlor, alkalita, tvrdost. Čistá voda bez dráždění pokožky.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">📞</div>
+        <h3>Poradenství a podpora</h3>
+        <p>Nejste si jisti co váš bazén potřebuje? Rádi poradíme telefonicky i osobně. Jsme tu pro vás i mimo sezónu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="proc-my">
+  <div class="section-inner">
+    <div class="section-label reveal">Proč BAVO RH</div>
+    <h2 class="section-title reveal">Spolehlivý partner<br />pro váš bazén</h2>
+    <div class="why-grid">
+      <div class="why-left">
+        <div class="why-item reveal">
+          <div class="why-num">01</div>
+          <div>
+            <h4>Místní specialista</h4>
+            <p>Jsme firma z Liberce, která zná zdejší podmínky. Rychlá dostupnost bez čekání na technika z druhého konce republiky.</p>
+          </div>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-num">02</div>
+          <div>
+            <h4>Komplexní péče</h4>
+            <p>Postaráme se o vše – od chemie vody po servis čerpadla. Nemusíte shánět víc dodavatelů, vše vyřídíme za vás.</p>
+          </div>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-num">03</div>
+          <div>
+            <h4>Transparentní ceny</h4>
+            <p>Ceny předem, bez skrytých poplatků. Vždy víte, za co platíte. Nabízíme jasné balíčky i individuální řešení.</p>
+          </div>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-num">04</div>
+          <div>
+            <h4>Rychlá reakce</h4>
+            <p>Problém s bazénem? Ozýváme se do 48 hodin. Urgentní záležitosti řešíme přednostně, aby vaše sezóna netrpěla.</p>
+          </div>
+        </div>
+      </div>
+      <div class="why-right reveal">
+        <h3>Obsluhovaná oblast</h3>
+        <p>Poskytujeme servis v Liberci a širokém okolí. Pokud si nejste jistí, zda k vám dojedeme – zavolejte nám, rádi se domluvíme.</p>
+        <div class="region-map">
+          <strong>📍 Primární oblast</strong>
+          <div class="region-tags">
+            <span class="region-tag">Liberec</span>
+            <span class="region-tag">Jablonec n. N.</span>
+            <span class="region-tag">Frýdlant</span>
+            <span class="region-tag">Chrastava</span>
+            <span class="region-tag">Hrádek n. N.</span>
+            <span class="region-tag">Tanvald</span>
+            <span class="region-tag">Semily</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENIK -->
+<section id="cenik">
+  <div class="section-inner">
+    <div class="pricing-header">
+      <div class="section-label reveal">Ceník</div>
+      <h2 class="section-title reveal">Jasné ceny,<br />žádná překvapení</h2>
+      <p class="section-sub reveal">Účtujeme přehledně – podle skutečně odpracovaného času a ujeté vzdálenosti. Žádné skryté poplatky.</p>
+    </div>
+    <div class="price-table-wrap reveal">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Popis</th>
+            <th>Cena</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Práce – 1 pracovník</td>
+            <td class="price-val">700 Kč / hod.</td>
+          </tr>
+          <tr>
+            <td>Práce – 2 pracovníci</td>
+            <td class="price-val">1 100 Kč / hod.</td>
+          </tr>
+          <tr>
+            <td>Doprava</td>
+            <td class="price-val">15 Kč / km</td>
+          </tr>
+          <tr class="price-row-highlight">
+            <td>Doprava – Liberec (paušál)</td>
+            <td class="price-val">500 Kč</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="pricing-note reveal">Ceny jsou bez DPH. Přesnou kalkulaci připravíme po krátké konzultaci zdarma – <a href="#kontakt">napište nám</a>.</p>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <div class="section-inner">
+    <div class="section-label reveal">Kontakt</div>
+    <h2 class="section-title reveal">Pojďme se domluvit</h2>
+    <p class="section-sub reveal">Napište nám nebo zavolejte – nezávazně probereme, co váš bazén potřebuje.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item reveal">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Telefon</h4>
+            <a href="tel:+420776742175">776 742 175</a>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>E-mail</h4>
+            <a href="mailto:r.harbich@seznam.cz">r.harbich@seznam.cz</a>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Adresa</h4>
+            <p>Ruprechtická 320/18<br />460 01 Liberec</p>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Dostupnost</h4>
+            <p>Po–Pá: 7:00 – 18:00<br />So: dle dohody</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3>Nezávazná poptávka</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Jméno</label>
+            <input type="text" placeholder="Jan Novák" />
+          </div>
+          <div class="form-group">
+            <label>Telefon</label>
+            <input type="tel" placeholder="777 123 456" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" placeholder="jan.novak@email.cz" />
+        </div>
+        <div class="form-group">
+          <label>Typ poptávky</label>
+          <select>
+            <option>Jarní zprovoznění</option>
+            <option>Pravidelná údržba</option>
+            <option>Zazimování</option>
+            <option>Servis technologie</option>
+            <option>Jiné</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Zpráva</label>
+          <textarea placeholder="Popište nám váš bazén a co potřebujete..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="submitForm()">Odeslat poptávku →</button>
+        <div id="form-success" class="form-success hidden">✅ Děkujeme! Ozveme se vám co nejdříve.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <img src="bavorh-logo.png" alt="BAVORH" />
+    </div>
+    <span class="footer-copy">© 2025 BAVO RH s.r.o. · IČO: 05263964</span>
+    <div class="footer-links">
+      <a href="#sluzby">Služby</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
